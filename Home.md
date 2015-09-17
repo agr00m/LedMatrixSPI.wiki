@@ -10,4 +10,4 @@ The LedControl library only updates one row, on one IC, per data packet. So if y
 
 Note: I have no idea these numbers are accurate, but it gives you an idea of why it was necessary to write a faster library.
 
-The LedMatrix and LedMatrixSPI libraries are identical except that this library requires you to use the Arduino's SPI pins, where the LedMatrix library allows you to specify the pins used.
+The LedMatrix and LedMatrixSPI libraries are identical except that this library is much faster, but requires you to use the Arduino's SPI pins. The LedMatrix library allows you to specify the pins used.
