@@ -1,0 +1,1 @@
+**NOTE**: The library can handle up to 32 rows and 32 columns of 8x8 displays (1,024 8x8 displays or 256 x 256 leds); however, due to display buffering it's unlikely the MCU will have sufficient memory to support more than 180 8x8 displays.
