@@ -10,6 +10,8 @@ void **setFont**(font f)
 
 Sets the font to use for the scrollChar() and drawChar() functions. There are currently two supported fonts, 5x7 and 8x8. The default 8x8.
 
+enum font {FONT5x7, FONT8x8}
+
 void **setLed**(uint8_t x, uint8_t y, bool value)
 
 Sets the value of an individual led in the array buffer at the x, y coordinates specified. This only changes the value of the led in the display buffer, but does not update the display. You must use the update() function to update the display. The coordinate grid starts in the upper left corner (0,0). Coordinates outside the matrix's range are ignored.
